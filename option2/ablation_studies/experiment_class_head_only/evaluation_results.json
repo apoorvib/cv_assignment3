@@ -1,0 +1,64 @@
+{
+    "0": {
+        "class_name": "Unknown",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+    },
+    "1": {
+        "class_name": "Person",
+        "precision": 0.13604488059460745,
+        "recall": 0.5329670300386427,
+        "f1": 0.2167594520525418,
+        "tp": 97,
+        "fp": 616,
+        "fn": 85
+    },
+    "2": {
+        "class_name": "Car",
+        "precision": 0.3596491196522007,
+        "recall": 0.5857142773469389,
+        "f1": 0.4456516976611786,
+        "tp": 41,
+        "fp": 73,
+        "fn": 29
+    },
+    "3": {
+        "class_name": "Other Vehicle",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+    },
+    "4": {
+        "class_name": "Other Object",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+    },
+    "5": {
+        "class_name": "Bike",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+    },
+    "overall": {
+        "precision": 0.16686819810535888,
+        "recall": 0.5227272707472452,
+        "f1": 0.2529785511090512,
+        "tp": 138,
+        "fp": 689,
+        "fn": 126
+    }
+}
